@@ -1,6 +1,20 @@
 ---
 name: explain-html
-description: "用清晰、可验证的方式解释概念、代码、错误、数据或流程，并将最终结果交付为离线可打开的单文件可视化 HTML 界面。"
+display_name: "可视化解释"
+display_name_en: "Visual Explainer"
+description: "当用户要求解释概念、代码、错误、数据或流程，并希望用网页、图解或可视化方式呈现时，生成可离线打开的单文件 HTML。"
+description_zh: "将复杂概念、代码、数据和流程讲清楚，生成可离线打开的可视化网页。"
+description_en: "Explain complex concepts, code, data, and processes in a visual HTML page that works offline."
+version: "1.0.0"
+author: "mojianpo"
+examples_zh:
+  - "用图解网页解释什么是机器学习，给没有技术背景的人看。"
+  - "解释这段代码的执行流程，做成可以离线打开的网页。"
+  - "把这份数据的变化趋势和关键结论做成可视化说明。"
+examples_en:
+  - "Explain machine learning in a visual page for a non-technical audience."
+  - "Explain how this code works in an HTML page I can open offline."
+  - "Visualize the trends and key findings in this dataset."
 ---
 
 # 复杂内容解释与离线可视化
@@ -87,9 +101,9 @@ description: "用清晰、可验证的方式解释概念、代码、错误、数
 3. 实现单文件 HTML，所有资源内嵌，保留必要的交互和状态。
 4. 验收后再交付：
    - 断网或禁用网络后直接打开文件，页面仍能渲染且核心交互可用；
-   - 搜索 HTML，确认没有 `http://`、`https://`、`//` 外链、远程字体、外部脚本或外部图片引用；
+   - 检查资源加载和网络请求，确认没有依赖外部脚本、样式、字体、图片或接口；普通来源链接和 SVG 命名空间不属于资源依赖；
    - 检查手机和桌面宽度、键盘操作、焦点、文字准确性、控制台错误和图表文字替代说明；
    - 检查 Loading、Empty、Error、Disabled，仅在确有动态交互时验收对应状态；
-   - 明确告知用户已知假设、示例数据和未能验证的内容。
+   - 明确告知用户已知假设、示例数据和未能验证的内容；无法执行的验收项目如实说明，不声称已经通过。
 
 最终回复保持简短：提供 HTML 文件链接、打开方式、页面包含的主要内容，以及任何重要假设或验证限制。

@@ -1,6 +1,18 @@
 ---
 name: handdraw-style-prompter
-description: Turn a 001–216 hand-drawn style number and image theme into bilingual prompts, or generate an image with a model-capability-aware decision about whether the matching numbered image is needed as a style reference.
+display_name: "手绘风格提示词"
+display_name_en: "Hand-drawn Style Prompter"
+description: "根据 001–216 手绘风格编号和主题生成中英文生图提示词；用户明确要求时辅助生成图片。适用于手绘风格、风格编号和生图提示词请求。"
+description_zh: "选择手绘风格编号并输入主题，生成中英文生图提示词；也可按要求生成图片。"
+description_en: "Choose a hand-drawn style number and theme to create bilingual image prompts or request an image."
+version: "1.0.0"
+author: "mojianpo"
+examples_zh:
+  - "用 041 号风格，为秋天的第一杯奶茶写生图提示词"
+  - "用 193 号风格生成一张大唐夜宴图片"
+examples_en:
+  - "Write image prompts for a cup of autumn milk tea in style 041"
+  - "Generate an image of a Tang Dynasty banquet in style 193"
 ---
 
 # Hand-drawn Style Prompter
@@ -13,7 +25,7 @@ When the user explicitly requests image generation, first resolve the current im
 
 - `name_activation=strong`: first choice. Send only the indexed author name plus generated style name and theme; do not add core traits or pass a reference image.
 - If name activation is not strong but `traits_activation=strong` and the style has core traits, second choice. Add only positive, concrete visual traits to the author-name + style-name prompt and do not pass a reference image.
-- If neither author-name + style-name nor author-name + style-name + traits is strong, last choice. Pass the matching single reference image through the image-generation tool's `referenced_image_paths` parameter.
+- If neither author-name + style-name nor author-name + style-name + traits is strong, last choice. Pass the matching single reference image using the available image-generation tool's reference-image input (for example, `referenced_image_paths` when supported).
 - If the model identifier or its capability entry is unavailable, treat it as `unknown` and pass the image as the safe fallback.
 - Use `python scripts/resolve_reference.py --model <model> --style <number>` when a deterministic decision check is useful. The script prints JSON and never guesses an unknown model's capability.
 - The resolver reports `activation_source` as `name+style`, `name+style+traits`, or `reference-image`, plus the filtered `prompt_traits` when traits are used.
@@ -86,6 +98,8 @@ The following models have verified capability profiles in `references/model_capa
 ```
 
 ## Utilities
+
+Run commands from the skill directory; Python 3 is required. Splitting contact sheets additionally requires Pillow (`pip install Pillow`).
 
 - Rebuild the derived index and gallery: `python scripts/build_library.py`
 - Split contact sheets into numbered single images: `python scripts/split_contact_sheets.py`

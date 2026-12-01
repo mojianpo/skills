@@ -24,7 +24,7 @@ Buffett's ideal is to "hold forever," but that ideal has preconditions. The foll
 **Condition Three: Management Integrity Is in Question**
 - Accounting fraud or material deception
 - Serious self-dealing in capital allocation decisions
-- Once discovered, sell immediately. Integrity problems do not fix themselves.
+- A substantiated integrity issue warrants serious reassessment; distinguish allegations from verified facts and consider the investor?s circumstances before deciding whether to sell.
 
 > "When I realize I've hired a dishonest person, I have no interest in thinking about how smart he might be."
 
