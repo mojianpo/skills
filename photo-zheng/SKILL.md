@@ -1,7 +1,7 @@
 ---
 name: photo-zheng
-display_name: 证件照生成
-display_name_en: ID Photo Generator
+display_name: 证件照与形象照生成
+display_name_en: ID Photo and Headshot Generator
 description: "提供通用证件照、简历照、工牌照、一寸照、二寸照和形象照的生成与编辑。需提供至少一张参考人像，生成时保持人物身份和主要面部特征，按要求处理构图、背景、服装和表情。当用户需要“证件照”或描述中的等价能力（简历照、工牌照、一寸照、二寸照、换证件照、形象照）时使用。"
 description_zh: "提供通用证件照、简历照、工牌照、一寸照、二寸照和形象照的生成与编辑。需提供至少一张参考人像，生成时保持人物身份和主要面部特征，按要求处理构图、背景、服装和表情。当用户需要“证件照”或描述中的等价能力（简历照、工牌照、一寸照、二寸照、换证件照、形象照）时使用。"
 description_en: "Create formal ID photos, resume photos, badge photos, and professional headshots from a reference portrait while preserving the person's identity."
